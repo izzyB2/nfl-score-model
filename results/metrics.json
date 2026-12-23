@@ -1,0 +1,35 @@
+{
+  "games": 794,
+  "seasons": [
+    2024,
+    2026
+  ],
+  "through": "2026-12-21",
+  "scores": {
+    "Always pick the home team": {
+      "winner_pct": 0.534766,
+      "margin_mae": 10.999307,
+      "total_mae": 10.814183,
+      "brier": 0.249723
+    },
+    "This model": {
+      "winner_pct": 0.648546,
+      "margin_mae": 10.111711,
+      "total_mae": 10.427395,
+      "brier": 0.2222
+    },
+    "Closing betting line": {
+      "winner_pct": 0.678887,
+      "margin_mae": 9.59005,
+      "total_mae": 10.178212,
+      "brier": 0.208635
+    }
+  },
+  "interval_90_coverage": 0.903,
+  "against_spread_2pt": {
+    "wins": 193,
+    "losses": 207,
+    "win_pct": 0.4825
+  },
+  "best_model_weight_vs_line": 0.05
+}
